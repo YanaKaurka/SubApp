@@ -1,0 +1,21 @@
+﻿<Window x:Class="SubApp.Auth"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:SubApp"
+        mc:Ignorable="d"
+        Title="Auth" Height="250" Width="350">
+    <StackPanel Margin="20">
+        <TextBlock Text="ВХОД В СИСТЕМУ" FontSize="16" FontWeight="Bold" FontFamily="Times New Roman" 
+                   HorizontalAlignment="Center" Margin="0,0,0,20"/>
+        <TextBlock Text="Логин:" FontSize="16" FontFamily="Times New Roman"/>
+        <TextBox x:Name="txtLogin" Margin="0,5,0,15"/>
+        <TextBlock Text="Пароль:" FontSize="16" FontFamily="Times New Roman"/>
+        <PasswordBox x:Name="txtPassword" Margin="0,5,0,15"/>
+        <Button x:Name="btnLogin" Content="Войти" Click="btnLogin_Click" Background="Green" Foreground="White" Height="35">
+        </Button>
+        <TextBlock x:Name="txtError" Foreground="Red" Margin="0,10" 
+                   HorizontalAlignment="Center"/>
+    </StackPanel>
+</Window>
